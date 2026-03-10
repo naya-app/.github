@@ -54,8 +54,6 @@ Controle financeiro
 Gestão de clientes  
 Relatórios
 
-<a href="https://github.com/naya-app/barberix">Ver repositório</a>
-
 </td>
 
 <td width="33%" align="center">
@@ -69,8 +67,6 @@ Controle de peças
 Histórico de veículos  
 Financeiro
 
-<a href="https://github.com/naya-app/mecanix">Ver repositório</a>
-
 </td>
 
 <td width="33%" align="center">
@@ -83,8 +79,6 @@ PDV
 Controle de estoque  
 Gestão de clientes  
 Relatórios de vendas
-
-<a href="https://github.com/naya-app/convenix">Ver repositório</a>
 
 </td>
 
